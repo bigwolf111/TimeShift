@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <OutputType>Library</OutputType>
+    <AssemblyName>TimeShift.Core</AssemblyName>
+    <RootNamespace>TimeShift.Core</RootNamespace>
+    <Platforms>AnyCPU;x86;x64</Platforms>
+    <!-- Core is pure IL and uses IntPtr for all native handles: AnyCPU works from both x86 and x64 apps. -->
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+
+</Project>
