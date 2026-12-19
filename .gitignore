@@ -1,0 +1,23 @@
+# Build outputs
+bin/
+obj/
+build/obj/
+build/out/
+build/*.log
+build/*.txt
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.ipdb
+*.iobj
+*.tlog
+
+# Freebuff Desktop local files
+.freebuff/
